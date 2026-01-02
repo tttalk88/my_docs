@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site # 編譯輸出的資料夾
+
+website:
+  title: "Firmware Knowledge Base"
+  
+  # 左側側邊欄 (Sidebar) - 像 Docsify 那樣
+  sidebar:
+    style: "docked"
+    search: true
+    contents:
+      - section: "Home"
+        contents: 
+          - index.qmd
+      - section: "Projects"
+        contents:
+          - gallery.qmd  # 我們等一下要建這個
+
+format:
+  html:
+    theme: cosmo         # 推薦主題: cosmo, flatly, darkly (夜間模式)
+    css: styles.css
+    toc: true            # 右側文章目錄
+    lightbox: true       # ✅ 開啟相片燈箱特效

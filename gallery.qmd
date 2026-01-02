@@ -1,0 +1,9 @@
+--
+title: "Project Gallery"
+---## 測試影片 (Video)
+{{< video https://www.youtube.com/embed/wo9vZccmqwc >}}
+## 測試相片牆 (Lightbox)
+::: {layout-ncol=2}
+![PCB Top](https://placehold.co/600x400/png?text=PCB)
+![Debug Log](https://placehold.co/600x400/png?text=Log)
+:::
