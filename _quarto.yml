@@ -3,19 +3,30 @@ project:
   output-dir: _site # 編譯輸出的資料夾
 
 website:
-  title: "Firmware Knowledge Base"
+  title: "TTTalk"
+  description: "書後心得"
   
-  # 左側側邊欄 (Sidebar) - 像 Docsify 那樣
-  sidebar:
-    style: "docked"
+  # 頂部導覽列
+  navbar:
+    background: primary
     search: true
-    contents:
-      - section: "Home"
-        contents: 
-          - index.qmd
-      - section: "Projects"
-        contents:
-          - gallery.qmd  # 我們等一下要建這個
+    left:
+      - text: "首頁"
+        href: index.qmd
+      - text: "技術筆記"
+        href: tech/index.qmd
+      - text: "財經觀點"
+        href: finance/index.qmd
+      - text: "最新消息"
+        href: news/index.qmd
+
+  # 頁尾與計數器
+  page-footer:
+    center: |
+      © 2025 BebeTalk. Built with Quarto.
+      <br>
+      <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+      <span id="busuanzi_container_site_pv" style="display:none;">👁️ 總瀏覽 <span id="busuanzi_value_site_pv"></span> 次</span>
 
 format:
   html:

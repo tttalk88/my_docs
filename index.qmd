@@ -1,7 +1,26 @@
 ---
-title: "my_wiki"
+title: "歡迎來到 TTTalk"
+subtitle: "紀錄技術成長、投資心得與生活動態"
+page-layout: full
 ---
 
-This is a Quarto website.
+::: {layout-ncol=3}
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+### 🛠️ Tech Note
+科技新知
+[前往閱讀 &rarr;](tech/index.qmd)
+
+### 💰 Finance
+ETF 投資策略、市場觀察與配置心得。
+[前往閱讀 &rarr;](finance/index.qmd)
+
+### 📰 News
+最新消息與網站更新紀錄。
+[前往閱讀 &rarr;](news/index.qmd)
+
+:::
+
+---
+
+## 🚀 關於這個網站
+這是我的數位花園，使用 Quarto + Vercel 自動化建置。
